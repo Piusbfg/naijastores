@@ -1,0 +1,14 @@
+# Python virtual environment
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.pyc
+
+
+# Google Cloud service account credentials
+naijastores-catalyst-cohort-1-1e98c16d7a23.json
